@@ -1,7 +1,7 @@
 # Open Source Audit Project – Python
 
 ## Student Details
-Name: Nipun  
+Name: Nipun Mittal
 Reg. Number: 24MIM10186
 
 ## Project Overview
